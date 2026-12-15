@@ -23,6 +23,16 @@ Live TV on your Nintendo Switch. Browse channels by category, search by name, fl
 
 You need a homebrew-enabled Switch and an internet connection. For the best performance, open the Homebrew Menu in full memory mode by holding **R** on a game's icon (title takeover) instead of using the album applet.
 
+**Or build a standalone NSP with [NX Porting Kit](https://github.com/zhtipu/nx-porting-kit)**
+
+NX Porting Kit (Windows) builds a standalone NX TV NSP from the latest release, with its own icon on the home screen.
+No forwarder and no separate .nro needed: open the app's **Apps** tab, click **NX TV** and press **Build NSP**
+(you need your own `prod.keys`), then install the NSP like any other.
+
+On first start the NSP copies the app to `/switch/NXTV/` on the SD card (or updates an older copy there) and runs it from
+there, so updates from the About tab and your settings and servers keep working as usual. If you already installed
+the forwarder, you can delete it: both start the same copy on the SD card.
+
 ## Controls
 
 **Channel list**
