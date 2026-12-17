@@ -1,6 +1,10 @@
 <p align="center"><img src="docs/img/banner.png" alt="NX TV" width="100%"></p>
 
-<p align="center">![Platform](https://img.shields.io/badge/Platform-Nintendo%20Switch-E60012?style=for-the-badge&logo=nintendoswitch&logoColor=white) ![Version](https://img.shields.io/badge/Version-1.9.0-2563EB?style=for-the-badge) ![License](https://img.shields.io/badge/License-Apache%202.0-4B5563?style=for-the-badge)</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Platform-Nintendo%20Switch-E60012?style=for-the-badge&logo=nintendoswitch&logoColor=white" alt="Platform">
+<img src="https://img.shields.io/badge/Version-1.9.0-2563EB?style=for-the-badge" alt="Version">
+<img src="https://img.shields.io/badge/License-Apache%202.0-4B5563?style=for-the-badge" alt="License">
+</p>
 
 <p align="center">
 <a href="https://github.com/zhtipu/nx-tv/releases/latest"><img src="https://img.shields.io/badge/Download-NXTV.nro-DC2626?style=for-the-badge" alt="Download"></a>
