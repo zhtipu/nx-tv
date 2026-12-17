@@ -12,7 +12,6 @@
 
 NX TV plays live TV on your Switch. Pick a channel from the guide, search by name, zap with the shoulder buttons, and the app recovers by itself when a stream drops. Add as many TV servers as you like. Each one is just a file you copy to the SD card.
 
-Made by [Zahidul Haque Tipu](https://github.com/zhtipu1).
 
 ## A look inside
 
