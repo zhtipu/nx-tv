@@ -209,7 +209,7 @@ To publish an update, bump the version in `CMakeLists.txt`, build, then create a
 
 ## Credits
 
-- Developed by **Zahidul Haque Tipu** ([@zhtipu1](https://github.com/zhtipu1))
+- Developed by **Zahidul Haque Tipu** ([@zhtipu](https://github.com/zhtipu))
 - Based on [Switchfin](https://github.com/dragonflylee/switchfin) by dragonflylee, licensed under Apache-2.0
 - UI toolkit: [borealis](https://github.com/natinusala/borealis), via [wiliwili](https://github.com/xfangfang/wiliwili)
 - Playback: [mpv](https://mpv.io/) and FFmpeg
