@@ -2,7 +2,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Platform-Nintendo%20Switch-E60012?style=for-the-badge&logo=nintendoswitch&logoColor=white" alt="Platform">
-<img src="https://img.shields.io/badge/Version-1.9.0-2563EB?style=for-the-badge" alt="Version">
+<img src="https://img.shields.io/badge/Version-1.10.0-2563EB?style=for-the-badge" alt="Version">
 <img src="https://img.shields.io/badge/License-Apache%202.0-4B5563?style=for-the-badge" alt="License">
 </p>
 
