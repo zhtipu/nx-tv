@@ -15,7 +15,7 @@ NX TV plays live TV on your Switch. Pick a channel from the guide, search by nam
 
 ## A look inside
 
-![Home](docs/img/home.png)
+![Home](docs/img/home.jpg)
 *Home: live news headlines on top, then rows of live channels.*
 
 | | |
